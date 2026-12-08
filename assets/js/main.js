@@ -1,13 +1,13 @@
 "use strict";
 
-import { initMobileMenu } from "./components/menu.js?v=20261208\";
-import { initScrollUi } from "./components/scroll-ui.js?v=20261208\";
-import { initAccordions } from "./components/accordion.js?v=20261208\";
-import { initCouponPrint } from "./components/coupon-print.js?v=20261208\";
-import { initMotionReveal } from "./components/motion-reveal.js?v=20261208\";
-import { initCatalogPage } from "./pages/catalog-page.js?v=20261208\";
-import { initProductDetailPage } from "./pages/product-detail.js?v=20261208\";
-import { initGlossaryPage } from "./pages/glossary.js?v=20261208\";
+import { initMobileMenu } from "./components/menu.js?v=20261208";
+import { initScrollUi } from "./components/scroll-ui.js?v=20261208";
+import { initAccordions } from "./components/accordion.js?v=20261208";
+import { initCouponPrint } from "./components/coupon-print.js?v=20261208";
+import { initMotionReveal } from "./components/motion-reveal.js?v=20261208";
+import { initCatalogPage } from "./pages/catalog-page.js?v=20261208";
+import { initProductDetailPage } from "./pages/product-detail.js?v=20261208";
+import { initGlossaryPage } from "./pages/glossary.js?v=20261208";
 
 /**
  * Application initializer executed once the DOM is ready.
