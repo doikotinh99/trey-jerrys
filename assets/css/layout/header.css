@@ -37,14 +37,6 @@
   white-space: nowrap;
 }
 
-.top-bar__icon-flame {
-  color: #c81e1e;
-}
-
-.top-bar__icon-snow {
-  color: #0369a1;
-}
-
 .top-bar__dot {
   width: 0.5rem;
   height: 0.5rem;
