@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js?v=20261208";
-import { delegate } from "../core/events.js?v=20261208";
+import { qs, qsa } from "../core/dom.js?v=20261208.2";
+import { delegate } from "../core/events.js?v=20261208.2";
 
 /**
  * Copies text to the clipboard using Clipboard API with a DOM fallback.

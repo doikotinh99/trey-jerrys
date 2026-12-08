@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa, setText } from "../core/dom.js?v=20261208";
-import { on } from "../core/events.js?v=20261208";
+import { qs, qsa, setText } from "../core/dom.js?v=20261208.2";
+import { on } from "../core/events.js?v=20261208.2";
 
 /**
  * Initializes live keyword filtering on the HVAC Glossary page.

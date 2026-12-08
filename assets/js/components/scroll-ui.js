@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs } from "../core/dom.js?v=20261208";
-import { on } from "../core/events.js?v=20261208";
+import { qs } from "../core/dom.js?v=20261208.2";
+import { on } from "../core/events.js?v=20261208.2";
 
 /**
  * Updates the top scroll progress bar, back-to-top button, and mobile floating call pill.
