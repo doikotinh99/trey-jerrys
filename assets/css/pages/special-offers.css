@@ -1,0 +1,217 @@
+/* Special Offers Page: Savings Trust Strip, 3-Step Redemption, Illinois Rebates & Accordion FAQ */
+
+.offers-trust-strip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(232, 207, 160, 0.22);
+}
+
+.offers-trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-gold-300);
+}
+
+.offers-trust-item .icon {
+  flex: 0 0 auto;
+}
+
+.redeem-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.redeem-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-teal-600);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.redeem-card__step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 900;
+  color: var(--color-text-inverse);
+  background: var(--gradient-copper);
+  border-radius: var(--radius-full);
+}
+
+.redeem-card__title {
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--color-slate-900);
+}
+
+.redeem-card__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.rebates-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.rebate-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-6);
+  background-color: rgba(7, 19, 26, 0.56);
+  border: 1px solid rgba(56, 201, 224, 0.28);
+  border-top: 4px solid var(--color-gold-500);
+  border-radius: var(--radius-lg);
+}
+
+.rebate-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.rebate-card__icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-gold-300);
+  background-color: rgba(217, 93, 22, 0.2);
+  border: 1px solid rgba(232, 207, 160, 0.35);
+  border-radius: var(--radius-md);
+}
+
+.rebate-card__title {
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--color-text-inverse);
+}
+
+.rebate-card__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-inverse-muted);
+}
+
+.rebate-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--color-text-inverse-muted);
+}
+
+.rebate-card__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.rebate-card__item .icon {
+  flex: 0 0 auto;
+  margin-top: 0.1rem;
+  color: var(--color-teal-400);
+}
+
+.rebate-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: auto;
+  padding-top: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--color-gold-300);
+}
+
+.rebate-card__link:hover {
+  color: var(--color-text-inverse);
+}
+
+.offers-faq-wrap {
+  max-width: 54rem;
+  margin: var(--space-6) auto 0;
+}
+
+.offers-cta-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background-color: var(--color-mist);
+  border: 1px solid var(--color-border-cool);
+  border-left: 4px solid var(--color-copper-600);
+  border-radius: var(--radius-lg);
+}
+
+.offers-cta-bar__title {
+  margin-bottom: var(--space-1);
+  font-size: var(--text-xl);
+  font-weight: 900;
+  color: var(--color-slate-900);
+}
+
+.offers-cta-bar__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.offers-cta-bar__actions {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (min-width: 48rem) {
+  .offers-trust-strip,
+  .redeem-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .offers-cta-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 64rem) {
+  .rebates-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .page-header,
+  .redeem-section,
+  .rebates-section,
+  .offers-faq-section,
+  .offers-cta-section {
+    display: none;
+  }
+}

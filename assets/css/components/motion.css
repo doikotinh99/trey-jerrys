@@ -1,0 +1,220 @@
+/* Sitewide Pure CSS Lottie-Style Icon Animations, Ambient Motion & Scroll Reveal */
+
+@keyframes flameFlicker {
+  0%, 100% { transform: scaleY(1) scaleX(1) rotate(0deg); opacity: 1; }
+  35% { transform: scaleY(1.13) scaleX(0.93) rotate(-3deg); opacity: 0.92; }
+  70% { transform: scaleY(1.06) scaleX(0.97) rotate(3deg); opacity: 0.98; }
+}
+
+@keyframes snowSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes gearSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes wrenchRock {
+  0%, 100% { transform: rotate(0deg); }
+  22% { transform: rotate(-16deg) scale(1.06); }
+  55% { transform: rotate(12deg); }
+}
+
+@keyframes windFlow {
+  0% { stroke-dashoffset: 18; opacity: 0.45; }
+  50% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0.7; }
+}
+
+@keyframes windGlide {
+  0%, 100% { transform: translateX(0); opacity: 0.92; }
+  50% { transform: translateX(3px); opacity: 1; }
+}
+
+@keyframes phoneRing {
+  0%, 62%, 100% { transform: rotate(0deg) scale(1); }
+  68% { transform: rotate(-14deg) scale(1.1); }
+  74% { transform: rotate(14deg) scale(1.1); }
+  80% { transform: rotate(-10deg) scale(1.06); }
+  86% { transform: rotate(10deg) scale(1.04); }
+  92% { transform: rotate(0deg) scale(1); }
+}
+
+@keyframes boltZap {
+  0%, 70%, 100% { transform: scale(1); opacity: 1; }
+  78% { transform: scale(1.22) rotate(-6deg); opacity: 0.85; }
+  86% { transform: scale(0.95) rotate(4deg); opacity: 1; }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  50% { transform: scale(1.22) rotate(12deg); opacity: 0.78; }
+}
+
+@keyframes shieldPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.09); }
+}
+
+@keyframes clockTick {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-8deg); }
+  75% { transform: rotate(8deg); }
+}
+
+@keyframes pinBounce {
+  0%, 72%, 100% { transform: translateY(0); }
+  82% { transform: translateY(-4px) scale(1.08); }
+  92% { transform: translateY(1px); }
+}
+
+@keyframes heartBeat {
+  0%, 70%, 100% { transform: scale(1); }
+  78% { transform: scale(1.18); }
+  86% { transform: scale(0.96); }
+  93% { transform: scale(1.12); }
+}
+
+@keyframes bulbGlow {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 1; }
+  50% { transform: translateY(-2px) scale(1.12); opacity: 0.85; }
+}
+
+@keyframes badgeShimmer {
+  0% { transform: translateX(-140%) skewX(-22deg); }
+  36%, 100% { transform: translateX(250%) skewX(-22deg); }
+}
+
+@keyframes charFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-5px) scale(1.018); }
+}
+
+@keyframes salePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.09); }
+}
+
+/* Inline multi-part animated Hero SVGs */
+.anim-flame__outer { transform-box: fill-box; transform-origin: center bottom; animation: flameFlicker 1.8s ease-in-out infinite; }
+.anim-flame__core { transform-box: fill-box; transform-origin: center bottom; animation: flameFlicker 1.2s ease-in-out infinite reverse; }
+.anim-snowflake { transform-box: fill-box; transform-origin: center; animation: snowSpin 12s linear infinite; }
+.anim-wrench { transform-box: fill-box; transform-origin: center; animation: wrenchRock 2.6s ease-in-out infinite; }
+.anim-wind__line { stroke-dasharray: 18; animation: windFlow 2.1s ease-in-out infinite; }
+.anim-wind__line--delay { animation-delay: 0.45s; }
+.anim-star { transform-box: fill-box; transform-origin: center; animation: starTwinkle 2.3s ease-in-out infinite; }
+.anim-star--d2 { animation-delay: 0.35s; }
+.anim-star--d3 { animation-delay: 0.7s; }
+
+/* Sitewide Auto-Tagged Sprite Icon Animations */
+.icon {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.icon-anim--flame { transform-origin: center bottom; animation: flameFlicker 1.9s ease-in-out infinite; }
+.icon-anim--snowflake { animation: snowSpin 14s linear infinite; }
+.icon-anim--gears { animation: gearSpin 12s linear infinite; }
+.icon-anim--wrench { animation: wrenchRock 2.9s ease-in-out infinite; }
+.icon-anim--wind { animation: windGlide 2.4s ease-in-out infinite; }
+.icon-anim--bolt { animation: boltZap 2.8s ease-in-out infinite; }
+.icon-anim--star { animation: starTwinkle 2.6s ease-in-out infinite; }
+.icon-anim--shield { animation: shieldPulse 3.2s ease-in-out infinite; }
+.icon-anim--clock { animation: clockTick 3.4s ease-in-out infinite; }
+.icon-anim--map-pin { animation: pinBounce 3.6s ease-in-out infinite; }
+.icon-anim--house-heart { animation: heartBeat 3.2s ease-in-out infinite; }
+.icon-anim--energy-dollar { animation: bulbGlow 2.8s ease-in-out infinite; }
+.icon-anim--phone { animation: phoneRing 3.8s ease-in-out infinite; }
+
+/* Playful Spring Hover Boosts on Controls, Cards & Icons */
+.btn:hover .icon,
+.area-chip:hover .icon,
+.site-footer__social-link:hover .icon,
+.back-to-top:hover .icon {
+  transform: scale(1.18) rotate(-6deg);
+}
+
+.btn:hover .icon-anim--phone,
+.floating-call:hover .icon-anim--phone,
+.top-bar__phone:hover .icon-anim--phone {
+  animation-duration: 1.2s;
+}
+
+.btn:hover .icon-anim--printer { transform: translateY(-2px) scale(1.15); }
+.btn:hover .icon-anim--mail,
+.site-footer__email:hover .icon-anim--mail { transform: translateX(2px) rotate(-8deg) scale(1.12); }
+.back-to-top:hover .icon-anim--arrow-up { transform: translateY(-3px) scale(1.12); }
+
+.guide-article:hover .icon,
+.pillar-card:hover .icon,
+.rebate-card:hover .icon,
+.biz-card:hover .biz-card__icon .icon,
+.trust-bar__item:hover .trust-bar__badge .icon,
+.dispatch-hub__tile:hover .dispatch-hub__tile-icon .icon {
+  transform: scale(1.2);
+}
+
+.service-detail__bullet:hover .icon-anim--check,
+.promise-list__item:hover .icon-anim--check,
+.plan-card__item:hover .icon-anim--check {
+  transform: scale(1.25) rotate(-8deg);
+}
+
+/* Scroll-Triggered Reveal with Stagger */
+.has-motion [data-motion="reveal"] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 420ms ease, transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.has-motion [data-motion="reveal"]:nth-child(2) { transition-delay: 60ms; }
+.has-motion [data-motion="reveal"]:nth-child(3) { transition-delay: 120ms; }
+.has-motion [data-motion="reveal"]:nth-child(4) { transition-delay: 180ms; }
+
+.has-motion [data-motion="reveal"].is-in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.has-motion [data-motion="ambient"]:not(.is-animating) * {
+  animation-play-state: paused;
+}
+
+@keyframes chipJumpWave {
+  0%, 16%, 100% { transform: translateY(0) scale(1); }
+  7% { transform: translateY(-5px) scale(1.04); }
+  12% { transform: translateY(0) scale(0.99); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-flame__outer,
+  .anim-flame__core,
+  .anim-snowflake,
+  .anim-wrench,
+  .anim-wind__line,
+  .anim-star,
+  .icon,
+  .hero-promise-chip,
+  .hero-badge::after,
+  .eyebrow-pill--dark::after,
+  .dispatch-hub__sale-tag,
+  .promise-card__char,
+  .page-hero-mascot__img,
+  .dispatch-hub__mascot-img,
+  .hero-mascot-card__img,
+  .service-detail__media img,
+  .promo-stage__img,
+  .faq-buddy__img {
+    animation: none;
+    transition: none;
+  }
+
+  .has-motion [data-motion="reveal"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

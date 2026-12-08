@@ -1,0 +1,163 @@
+/* Shared Styles for Financing, About, Contact, Glossary, Privacy, and Sitemap */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+  padding: var(--space-6);
+  background-color: var(--color-alabaster);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-teal-600);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+  list-style: disc;
+  color: var(--color-text-muted);
+}
+
+.glossary-search {
+  max-width: 28rem;
+  margin-bottom: var(--space-6);
+}
+
+.glossary-search__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.glossary-search__label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.glossary-search__input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.95rem;
+  border: 1px solid var(--color-border);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background-color: var(--color-alabaster);
+  border-radius: var(--radius-sm);
+}
+
+.glossary-search__input:focus {
+  border-color: var(--color-teal-600);
+}
+
+.glossary-search__count {
+  margin-top: 0.4rem;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-subtle);
+}
+
+.direct-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.glossary-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.glossary-item {
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-copper-600);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.glossary-item__term {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--color-teal-700);
+}
+
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.sitemap-card {
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-copper-600);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.sitemap-card__title {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.sitemap-card__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sitemap-card__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--color-teal-700);
+}
+
+.sitemap-card__link:hover {
+  color: var(--color-copper-700);
+}
+
+.prose-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 52rem;
+}
+
+@media (min-width: 48rem) {
+  .glossary-list,
+  .sitemap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sitemap-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

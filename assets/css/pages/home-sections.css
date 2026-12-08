@@ -1,0 +1,206 @@
+/* Home Page Secondary Sections: Bright Guides, Sticker Equipment Showcase & Fun FAQ */
+
+.guides-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+}
+
+.guides-column__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 900;
+  color: var(--c-navy);
+}
+
+.guides-column__avatar {
+  flex: 0 0 auto;
+  width: 3.25rem;
+  height: 3.25rem;
+  object-fit: cover;
+  border: 2.5px solid var(--c-navy);
+  border-radius: 50%;
+  box-shadow: 0 4px 0 rgba(15, 42, 67, 0.16);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.showcase-card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  text-align: center;
+  background-color: var(--c-sky-soft);
+  border: 3px solid var(--c-navy);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.showcase-card__stickers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem 0;
+  background-color: #ffffff;
+}
+
+.showcase-card__sticker {
+  width: 2.65rem;
+  height: 2.65rem;
+}
+
+.showcase-card__advisor {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  text-align: left;
+  background-color: var(--c-cream);
+}
+
+.showcase-card__avatar {
+  flex: 0 0 auto;
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  border: 2.5px solid var(--c-orange);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+}
+
+.showcase-card__note {
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  color: var(--color-text-muted);
+}
+
+.showcase-card__note strong {
+  display: block;
+  margin-bottom: 0.1rem;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  color: var(--c-navy);
+}
+
+.showcase-card__media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background-color: #ffffff;
+  border-bottom: 2px solid var(--c-navy);
+}
+
+.showcase-card__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  padding: 0.5rem;
+  object-fit: contain;
+  background-color: var(--c-cream);
+  border: 2.5px solid var(--c-navy);
+  border-radius: var(--radius-md);
+}
+
+.faq-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.faq-buddy {
+  overflow: hidden;
+  background-color: var(--c-cream);
+  border: 3px solid var(--c-navy);
+  border-top: 8px solid var(--c-purple);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.faq-buddy__media {
+  overflow: hidden;
+  background-color: var(--c-sky-soft);
+}
+
+.faq-buddy__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 15%;
+  animation: charFloat 4.4s ease-in-out infinite;
+}
+
+.faq-buddy__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.faq-buddy__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 900;
+  color: var(--c-navy);
+}
+
+.faq-buddy__text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.faq-trigger-lead {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: left;
+}
+
+.faq-trigger-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  color: #ffffff;
+  background-color: var(--c-orange);
+  border: 2px solid var(--c-navy);
+  border-radius: 50%;
+}
+
+.accordion-item:nth-child(even) .faq-trigger-icon {
+  background-color: var(--c-sky-dark);
+}
+
+@media (min-width: 48rem) {
+  .guides-columns,
+  .showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .faq-editorial {
+    grid-template-columns: 0.36fr 0.64fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-buddy__img { animation: none; }
+}

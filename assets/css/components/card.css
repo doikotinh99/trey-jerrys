@@ -1,0 +1,112 @@
+/* Elevated Light Cards With Logo-Matched Accent Borders */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.card--flame-top {
+  border-top: 4px solid var(--color-copper-600);
+}
+
+.card--cyan-top {
+  border-top: 4px solid var(--color-teal-600);
+}
+
+.card--ember-top {
+  border-top: 4px solid var(--color-leaf-600);
+}
+
+.card__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__img--contain {
+  object-fit: contain;
+  padding: var(--space-3);
+  background-color: #ffffff;
+}
+
+.card__icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-md);
+}
+
+.card__icon-box--flame {
+  color: var(--color-copper-700);
+  background-color: var(--color-copper-100);
+}
+
+.card__icon-box--cyan {
+  color: var(--color-teal-700);
+  background-color: var(--color-teal-100);
+}
+
+.card__icon-box--ember {
+  color: var(--color-leaf-600);
+  background-color: var(--color-leaf-100);
+}
+
+.card__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+
+.card__body {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+}
+
+.card__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.card__bullet-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: auto;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-teal-700);
+}
+
+.card__link:hover {
+  color: var(--color-copper-700);
+}

@@ -1,0 +1,106 @@
+/* Design Tokens: Fun-But-Trustworthy Brand Palette for Jerry's Heating & Cooling */
+
+:root {
+  --font-display: "Fredoka", "Baloo 2", "Nunito", ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-sans: "Nunito", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 1rem + 0.35vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.65vw, 1.5rem);
+  --text-2xl: clamp(1.55rem, 1.25rem + 1.4vw, 2.35rem);
+  --text-3xl: clamp(1.75rem, 1.3rem + 2.2vw, 3.1rem);
+
+  /* Playful Core Palette Tokens (Client Spec) */
+  --c-orange: #ff7a1a;
+  --c-orange-dark: #c94a00;
+  --c-yellow: #ffc933;
+  --c-yellow-soft: #fff4cc;
+  --c-sky: #3bb8f5;
+  --c-sky-dark: #0369a1;
+  --c-sky-soft: #e6f6ff;
+  --c-purple: #8b5cf6;
+  --c-purple-dark: #6d28d9;
+  --c-purple-soft: #f3ecff;
+  --c-green: #34c759;
+  --c-green-dark: #15803d;
+  --c-green-soft: #e8faee;
+  --c-red: #ff4d4f;
+  --c-red-dark: #c81e1e;
+  --c-red-soft: #ffecec;
+  --c-navy: #0f2a43;
+  --c-cream: #fff8ec;
+
+  /* Mapped Brand Tokens (Backward Compatible With All Subpages) */
+  --color-slate-950: #0b1f33;
+  --color-slate-900: var(--c-navy);
+  --color-slate-800: #163a5c;
+  --color-slate-700: #214e75;
+
+  --color-copper-600: var(--c-orange);
+  --color-copper-700: var(--c-orange-dark);
+  --color-copper-100: #fff1e5;
+
+  --color-teal-600: #0284c7;
+  --color-teal-700: var(--c-sky-dark);
+  --color-teal-400: var(--c-sky);
+  --color-teal-100: var(--c-sky-soft);
+
+  --color-leaf-600: var(--c-green-dark);
+  --color-leaf-400: var(--c-green);
+  --color-leaf-100: var(--c-green-soft);
+
+  --color-gold-300: #ffe07d;
+  --color-gold-500: var(--c-yellow);
+
+  /* Bright Playful Content Surfaces */
+  --color-bg: #ffffff;
+  --color-alabaster: var(--c-cream);
+  --color-mist: var(--c-sky-soft);
+  --color-surface: #ffffff;
+  --color-border: #e6dac4;
+  --color-border-cool: #bde2f7;
+
+  /* High-Contrast WCAG AA Typography Colors */
+  --color-text: var(--c-navy);
+  --color-text-muted: #334e68;
+  --color-text-subtle: #4c647d;
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-muted: #dcecf8;
+
+  --color-success: var(--c-green-dark);
+  --color-error: var(--c-red-dark);
+  --color-focus: var(--c-sky-dark);
+
+  /* Playful Gradients */
+  --gradient-logo-spectrum: linear-gradient(90deg, #ff4d4f 0%, #ff7a1a 25%, #ffc933 50%, #34c759 75%, #3bb8f5 100%);
+  --gradient-hero-text: linear-gradient(135deg, #ff7a1a 0%, #ff4d4f 50%, #8b5cf6 100%);
+  --gradient-copper: linear-gradient(135deg, #ff7a1a 0%, #e65c00 100%);
+  --gradient-teal: linear-gradient(135deg, #1ea7eb 0%, #0369a1 100%);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --container-max: 76rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.95rem;
+  --radius-lg: 1.35rem;
+  --radius-fun: 1.65rem;
+  --radius-full: 9999px;
+
+  --border-fun: 3px solid var(--c-navy);
+  --shadow-sm: 0 3px 10px rgba(15, 42, 67, 0.08);
+  --shadow-md: 0 12px 28px rgba(15, 42, 67, 0.12);
+  --shadow-fun: 0 6px 0 rgba(15, 42, 67, 0.16);
+  --shadow-copper: 0 8px 22px rgba(255, 122, 26, 0.34);
+  --transition-fast: 170ms cubic-bezier(0.22, 1, 0.36, 1);
+}

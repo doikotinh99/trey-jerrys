@@ -1,0 +1,158 @@
+/* Home Page Hours of Operation & Accepted Payments Cards */
+
+.biz-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.biz-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+  padding: var(--space-6);
+  border: 3px solid var(--c-navy);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.biz-card--hours {
+  color: var(--c-navy);
+  background: linear-gradient(145deg, #fff8ec 0%, #fff1cc 100%);
+  border-top: 8px solid var(--c-orange);
+}
+
+.biz-card--payment {
+  color: var(--c-navy);
+  background: linear-gradient(145deg, #ffffff 0%, #e6f6ff 100%);
+  border-top: 8px solid var(--c-sky);
+}
+
+.biz-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.biz-card__head-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.biz-card__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: #ffffff;
+  background-color: var(--c-orange);
+  border: 2px solid var(--c-navy);
+  border-radius: 50%;
+}
+
+.biz-card--payment .biz-card__icon {
+  background-color: var(--c-sky-dark);
+}
+
+.biz-card__sticker {
+  width: 3.5rem;
+  height: 3.5rem;
+  flex: 0 0 auto;
+}
+
+.biz-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 900;
+}
+
+.biz-hours-highlights {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.6rem;
+}
+
+.biz-hours-pill {
+  padding: 0.7rem 0.95rem;
+  background-color: #ffffff;
+  border: 2px solid var(--c-navy);
+  border-radius: var(--radius-md);
+}
+
+.biz-hours-pill strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  color: var(--c-navy);
+}
+
+.biz-hours-pill span {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--c-orange-dark);
+}
+
+.biz-hours-pill--emerg {
+  background-color: var(--c-yellow);
+}
+
+.biz-hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.biz-hours-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px dashed rgba(15, 42, 67, 0.25);
+}
+
+.biz-hours-row__val {
+  font-weight: 900;
+  color: var(--c-sky-dark);
+  text-decoration: none;
+}
+
+.biz-card__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.payment-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.payment-badge {
+  padding: 0.4rem 0.85rem;
+  border: 2px solid var(--c-navy);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 900;
+  color: var(--c-navy);
+  background-color: var(--c-yellow-soft);
+  border-radius: var(--radius-full);
+}
+
+.payment-badge--sky { background-color: var(--c-sky-soft); }
+.payment-badge--green { background-color: var(--c-green-soft); }
+.payment-badge--purple { background-color: var(--c-purple-soft); }
+
+@media (min-width: 48rem) {
+  .biz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

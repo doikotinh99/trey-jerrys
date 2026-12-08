@@ -1,0 +1,174 @@
+/* Special Offer Printable Coupon Cards */
+
+.coupon-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.coupon-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--c-navy);
+  background: linear-gradient(180deg, #ffffff 0%, #fffaf0 100%);
+  border: 3px dashed var(--c-navy);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.coupon-card::before,
+.coupon-card::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 1.35rem;
+  height: 1.35rem;
+  background-color: var(--c-cream);
+  border: 3px solid var(--c-navy);
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.coupon-card::before { left: -0.78rem; }
+.coupon-card::after { right: -0.78rem; }
+
+.coupon-card--cool {
+  background: linear-gradient(180deg, #ffffff 0%, #eef9ff 100%);
+}
+
+.coupon-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.coupon-card__logo {
+  width: 5.5rem;
+  height: 3.48rem;
+  object-fit: contain;
+}
+
+.coupon-card__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.coupon-card__badge {
+  padding: 0.2rem 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-copper-700);
+  background-color: var(--color-copper-100);
+  border-radius: var(--radius-full);
+}
+
+.coupon-card--cool .coupon-card__badge {
+  color: var(--color-teal-700);
+  background-color: var(--color-teal-100);
+}
+
+.coupon-card__phone {
+  font-size: var(--text-base);
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--color-teal-700);
+}
+
+.coupon-card__discount {
+  font-size: clamp(1.9rem, 3vw, 2.35rem);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--color-copper-700);
+}
+
+.coupon-card--cool .coupon-card__discount {
+  color: var(--color-teal-700);
+}
+
+.coupon-card__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-slate-900);
+}
+
+.coupon-card__desc {
+  max-width: 28rem;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.coupon-card__code {
+  padding: 0.3rem 0.85rem;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--color-slate-900);
+  background-color: var(--color-alabaster);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+}
+
+.coupon-card__terms {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+}
+
+.coupon-card__expires {
+  font-size: var(--text-sm);
+  font-weight: 800;
+  color: var(--color-slate-900);
+}
+
+.coupon-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  width: 100%;
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+@media (min-width: 48rem) {
+  .coupon-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .scroll-progress,
+  .top-bar,
+  .site-header,
+  .site-footer,
+  .floating-call,
+  .back-to-top,
+  .coupon-card__actions,
+  .coupon-card:not(.coupon-card--print-target) {
+    display: none;
+  }
+
+  body {
+    background-color: #ffffff;
+  }
+
+  .coupon-card--print-target {
+    border-color: #000000;
+    box-shadow: none;
+  }
+}

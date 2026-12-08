@@ -1,0 +1,19 @@
+# Agent tooling and workspace instructions
+/.agent/
+/.agents/
+
+# Documentation, changelogs, and legacy or raw reference folders
+/docs/
+/old_website/
+/images/
+/assets/gif/
+/CHANGELOG.md
+/changelog.md
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

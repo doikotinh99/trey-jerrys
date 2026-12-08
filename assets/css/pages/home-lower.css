@@ -1,0 +1,297 @@
+/* Home Ticket-Cutout Coupons (Section 6) & Animated Van Neighborhood Areas (Section 7) */
+
+.promo-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-6);
+  overflow: hidden;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  color: var(--c-navy);
+  background: linear-gradient(135deg, #ffc933 0%, #ffe680 48%, #ffb74d 100%);
+  border: 3px solid var(--c-navy);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.promo-stage__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.promo-vouchers {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.promo-voucher {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding: 1.1rem 1.35rem;
+  background-color: #ffffff;
+  border: 3px dashed var(--c-navy);
+  border-radius: var(--radius-md);
+  box-shadow: 0 5px 0 rgba(15, 42, 67, 0.16);
+}
+
+.promo-voucher::before,
+.promo-voucher::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 1.15rem;
+  height: 1.15rem;
+  background-color: #ffe07d;
+  border: 2.5px solid var(--c-navy);
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.promo-voucher::before { left: -0.68rem; }
+.promo-voucher::after { right: -0.68rem; }
+
+.promo-voucher__sale {
+  position: absolute;
+  top: -0.65rem;
+  right: 0.85rem;
+  padding: 0.18rem 0.65rem;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: var(--c-red-dark);
+  border: 2px solid var(--c-navy);
+  border-radius: var(--radius-full);
+  transform: rotate(6deg);
+}
+
+.promo-voucher__amt {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.4vw, 2.25rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--c-orange-dark);
+}
+
+.promo-voucher__label {
+  font-size: var(--text-sm);
+  font-weight: 800;
+  color: var(--c-navy);
+}
+
+.promo-voucher__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  margin-top: 0.35rem;
+  padding-top: 0.5rem;
+  border-top: 1.5px dashed rgba(15, 42, 67, 0.25);
+}
+
+.promo-voucher__code {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-sky-dark);
+}
+
+.promo-stage__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.promo-stage__art-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.promo-stage__stickers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.promo-stage__sticker {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.promo-stage__art {
+  position: relative;
+  overflow: hidden;
+  max-width: 19rem;
+  margin-inline: auto;
+  border: 3px solid var(--c-navy);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.promo-stage__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  animation: charFloat 4.2s ease-in-out infinite;
+}
+
+/* Neighborhood Areas + Animated Little Van */
+.areas-van-track {
+  position: relative;
+  overflow: hidden;
+  height: 3.4rem;
+  margin-top: var(--space-5);
+  border-bottom: 3px dashed var(--c-navy);
+}
+
+.areas-van-track__van {
+  position: absolute;
+  bottom: 0.15rem;
+  left: -8rem;
+  width: 5.5rem;
+  height: auto;
+  animation: vanCruise 16s linear infinite;
+}
+
+.areas-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-8);
+  margin-top: var(--space-6);
+}
+
+.areas-visual {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid var(--c-navy);
+  border-top: 8px solid var(--c-sky);
+  border-radius: var(--radius-fun);
+  box-shadow: var(--shadow-fun);
+}
+
+.areas-visual__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.areas-visual__badge {
+  position: absolute;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.9rem;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 900;
+  color: var(--c-navy);
+  background-color: var(--c-yellow);
+  border: 2px solid var(--c-navy);
+  border-radius: var(--radius-full);
+}
+
+.areas-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.areas-statement {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--c-orange-dark);
+}
+
+.area-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.area-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.48rem 0.95rem;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--c-navy);
+  background-color: #ffffff;
+  border: 2.5px solid var(--c-navy);
+  border-radius: var(--radius-full);
+  box-shadow: 0 3px 0 rgba(15, 42, 67, 0.15);
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.area-chip:nth-child(3n+1) { background-color: var(--c-sky-soft); }
+.area-chip:nth-child(3n+2) { background-color: var(--c-yellow-soft); }
+.area-chip:nth-child(3n+3) { background-color: var(--c-green-soft); }
+
+.area-chip:hover {
+  transform: translateY(-3px) rotate(-1deg);
+  background-color: var(--c-yellow);
+}
+
+.area-chip .icon {
+  color: var(--c-red-dark);
+}
+
+.areas-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+@keyframes vanCruise {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(100vw + 12rem)); }
+}
+
+@media (min-width: 40rem) {
+  .promo-vouchers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .promo-stage { grid-template-columns: 1.28fr 0.72fr; }
+  .areas-split { grid-template-columns: 0.95fr 1.05fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-stage__img,
+  .areas-van-track__van {
+    animation: none;
+  }
+
+  .areas-van-track__van {
+    left: 1rem;
+  }
+}

@@ -1,0 +1,94 @@
+/* Accordion Component (Light Default + Dark Slate Modifier) */
+
+.accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@keyframes accordionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.accordion-item {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.accordion-item:hover {
+  border-color: var(--color-border-cool);
+}
+
+.accordion-item__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 100%;
+  min-height: 3.25rem;
+  padding: var(--space-4) var(--space-5);
+  border: 0;
+  font-size: var(--text-base);
+  font-weight: 700;
+  text-align: left;
+  color: var(--color-text);
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.accordion-item__trigger[aria-expanded="true"] {
+  color: var(--color-copper-700);
+}
+
+.accordion-item__trigger .icon {
+  transition: transform var(--transition-fast);
+}
+
+.accordion-item__trigger[aria-expanded="true"] .icon {
+  transform: rotate(180deg);
+}
+
+.accordion-item__panel {
+  padding: 0 var(--space-5) var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  animation: accordionReveal 220ms ease;
+}
+
+.accordion-item__panel[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accordion-item__panel {
+    animation: none;
+  }
+}
+
+.accordion-list--dark .accordion-item {
+  border-color: rgba(56, 201, 224, 0.25);
+  background-color: rgba(11, 28, 38, 0.72);
+  backdrop-filter: blur(10px);
+}
+
+.accordion-list--dark .accordion-item__trigger {
+  color: var(--color-text-inverse);
+}
+
+.accordion-list--dark .accordion-item__trigger[aria-expanded="true"] {
+  color: var(--color-gold-300);
+}
+
+.accordion-list--dark .accordion-item__panel {
+  color: var(--color-text-inverse-muted);
+}
