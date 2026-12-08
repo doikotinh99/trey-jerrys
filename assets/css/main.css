@@ -1,18 +1,18 @@
 /* Shared Stylesheet Entry Point (Base, Layout, and Shared Components) */
 
-@import url("./base/reset.css");
-@import url("./base/variables.css");
-@import url("./base/typography.css");
+@import url("./base/reset.css?v=20261208");
+@import url("./base/variables.css?v=20261208");
+@import url("./base/typography.css?v=20261208");
 
-@import url("./layout/grid.css");
-@import url("./layout/header.css");
-@import url("./layout/footer.css");
+@import url("./layout/grid.css?v=20261208");
+@import url("./layout/header.css?v=20261208");
+@import url("./layout/footer.css?v=20261208");
 
-@import url("./components/button.css");
-@import url("./components/card.css");
-@import url("./components/dropdown.css");
-@import url("./components/accordion.css");
-@import url("./components/dispatch-hub.css");
-@import url("./components/motion.css");
-@import url("./components/playful-theme.css");
-@import url("./components/fun-banners.css");
+@import url("./components/button.css?v=20261208");
+@import url("./components/card.css?v=20261208");
+@import url("./components/dropdown.css?v=20261208");
+@import url("./components/accordion.css?v=20261208");
+@import url("./components/dispatch-hub.css?v=20261208");
+@import url("./components/motion.css?v=20261208");
+@import url("./components/playful-theme.css?v=20261208");
+@import url("./components/fun-banners.css?v=20261208");

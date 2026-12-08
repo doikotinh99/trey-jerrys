@@ -1,6 +1,6 @@
 "use strict";
 
-import { createEl } from "../core/dom.js";
+import { createEl } from "../core/dom.js?v=20261208\";
 import {
   createStarRow,
   getFallbackImage,
@@ -8,8 +8,8 @@ import {
   getProductSector,
   getProductStage,
   getProductWidth
-} from "../core/products-store.js";
-import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js";
+} from "../core/products-store.js?v=20261208\";
+import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js?v=20261208\";
 
 /**
  * Renders Jerry's Showroom horizontal split cards (2-col editorial or compact list).
