@@ -79,3 +79,13 @@ h3,
   color: var(--color-leaf-600);
   background-color: var(--color-leaf-100);
 }
+
+.eyebrow-pill--light {
+  border-color: var(--cb-ice-border);
+  color: var(--cb-blue-dark);
+  background-color: var(--cb-ice);
+}
+
+a[href^="tel:"] {
+  white-space: nowrap;
+}

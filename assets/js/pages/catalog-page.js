@@ -1,11 +1,11 @@
 "use strict";
 
-import { qs, qsa, setText } from "../core/dom.js?v=20261224.1";
-import { on, delegate } from "../core/events.js?v=20261224.1";
-import { getQueryParam } from "../core/utils.js?v=20261224.1";
-import { getRoleMode, setRoleMode, loadProducts, matchesCriteria, showToast } from "../core/products-store.js?v=20261224.1";
-import { renderCatalogCards, renderPagination } from "./catalog-cards.js?v=20261224.1";
-import { populateBrandSelect, renderActiveChips, renderCategoryDock, sortProducts, syncRoleUi } from "./catalog-helpers.js?v=20261224.1";
+import { qs, qsa, setText } from "../core/dom.js?v=20261224.2";
+import { on, delegate } from "../core/events.js?v=20261224.2";
+import { getQueryParam } from "../core/utils.js?v=20261224.2";
+import { getRoleMode, setRoleMode, loadProducts, matchesCriteria, showToast } from "../core/products-store.js?v=20261224.2";
+import { renderCatalogCards, renderPagination } from "./catalog-cards.js?v=20261224.2";
+import { populateBrandSelect, renderActiveChips, renderCategoryDock, sortProducts, syncRoleUi } from "./catalog-helpers.js?v=20261224.2";
 
 const ITEMS_PER_PAGE = 6;
 const FACET_KEYS = ["stage", "airflow", "afue", "width", "btu", "brand"];

@@ -54,12 +54,12 @@
 
 .btn--cool {
   color: #ffffff;
-  background-color: var(--cb-blue);
+  background-color: var(--cb-blue-dark);
   box-shadow: var(--shadow-sm);
 }
 
 .btn--cool:hover {
-  background-color: var(--cb-blue-dark);
+  background-color: var(--cb-navy);
   box-shadow: var(--shadow-md);
 }
 

@@ -1,6 +1,6 @@
 "use strict";
 
-import { qsa } from "../core/dom.js?v=20261224.1";
+import { qsa } from "../core/dom.js?v=20261224.2";
 
 const ANIMATED_ICON_NAMES = new Set([
   "phone",

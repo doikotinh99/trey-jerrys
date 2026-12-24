@@ -1,17 +1,17 @@
 /* Shared Stylesheet Entry Point — Jerry's CoolBreeze Pro System */
 
-@import url("./base/reset.css?v=20261224.1");
-@import url("./base/variables.css?v=20261224.1");
-@import url("./base/typography.css?v=20261224.1");
+@import url("./base/reset.css?v=20261224.2");
+@import url("./base/variables.css?v=20261224.2");
+@import url("./base/typography.css?v=20261224.2");
 
-@import url("./layout/grid.css?v=20261224.1");
-@import url("./layout/header.css?v=20261224.1");
-@import url("./layout/footer.css?v=20261224.1");
+@import url("./layout/grid.css?v=20261224.2");
+@import url("./layout/header.css?v=20261224.2");
+@import url("./layout/footer.css?v=20261224.2");
 
-@import url("./components/button.css?v=20261224.1");
-@import url("./components/card.css?v=20261224.1");
-@import url("./components/dropdown.css?v=20261224.1");
-@import url("./components/accordion.css?v=20261224.1");
-@import url("./components/dispatch-hub.css?v=20261224.1");
-@import url("./components/motion.css?v=20261224.1");
-@import url("./components/subpage-banners.css?v=20261224.1");
+@import url("./components/button.css?v=20261224.2");
+@import url("./components/card.css?v=20261224.2");
+@import url("./components/dropdown.css?v=20261224.2");
+@import url("./components/accordion.css?v=20261224.2");
+@import url("./components/dispatch-hub.css?v=20261224.2");
+@import url("./components/motion.css?v=20261224.2");
+@import url("./components/subpage-banners.css?v=20261224.2");
