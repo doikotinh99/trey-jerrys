@@ -1,7 +1,7 @@
 "use strict";
 
-import { createEl } from "../core/dom.js?v=20261208.2";
-import { createIcon } from "../core/products-store.js?v=20261208.2";
+import { createEl } from "../core/dom.js?v=20261224.1";
+import { createIcon } from "../core/products-store.js?v=20261224.1";
 
 /**
  * Builds the Discontinued / Alternative overlay stamp element.

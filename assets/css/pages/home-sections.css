@@ -1,206 +1,281 @@
-/* Home Page Secondary Sections: Bright Guides, Sticker Equipment Showcase & Fun FAQ */
+/* Jerry's CoolBreeze Pro Homepage — About, Services, Equipment, Promo, Reviews & FAQ */
 
-.guides-columns {
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: start;
-  gap: var(--space-8);
-  margin-top: var(--space-8);
+.cb-section-head {
+  max-width: 44rem;
+  margin-bottom: var(--space-8);
 }
 
-.guides-column__title {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  margin-bottom: var(--space-4);
+.cb-eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-2);
   font-family: var(--font-display);
-  font-size: var(--text-xl);
-  font-weight: 900;
-  color: var(--c-navy);
-}
-
-.guides-column__avatar {
-  flex: 0 0 auto;
-  width: 3.25rem;
-  height: 3.25rem;
-  object-fit: cover;
-  border: 2.5px solid var(--c-navy);
-  border-radius: 50%;
-  box-shadow: 0 4px 0 rgba(15, 42, 67, 0.16);
-}
-
-.showcase-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: center;
-  gap: var(--space-8);
-}
-
-.showcase-card {
-  position: relative;
-  overflow: hidden;
-  padding: 0;
-  text-align: center;
-  background-color: var(--c-sky-soft);
-  border: 3px solid var(--c-navy);
-  border-radius: var(--radius-fun);
-  box-shadow: var(--shadow-fun);
-}
-
-.showcase-card__stickers {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.65rem 1rem 0;
-  background-color: #ffffff;
-}
-
-.showcase-card__sticker {
-  width: 2.65rem;
-  height: 2.65rem;
-}
-
-.showcase-card__advisor {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-4) var(--space-5);
-  text-align: left;
-  background-color: var(--c-cream);
-}
-
-.showcase-card__avatar {
-  flex: 0 0 auto;
-  width: 3.5rem;
-  height: 3.5rem;
-  object-fit: cover;
-  border: 2.5px solid var(--c-orange);
-  border-radius: 50%;
-  box-shadow: var(--shadow-sm);
-}
-
-.showcase-card__note {
   font-size: var(--text-xs);
-  line-height: 1.45;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cb-blue-dark);
+}
+
+.cb-heading {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--cb-navy);
+}
+
+.cb-lead {
+  margin-top: var(--space-3);
+  font-size: var(--text-base);
+  line-height: 1.65;
   color: var(--color-text-muted);
 }
 
-.showcase-card__note strong {
-  display: block;
-  margin-bottom: 0.1rem;
-  font-family: var(--font-display);
-  font-size: var(--text-sm);
-  color: var(--c-navy);
-}
-
-.showcase-card__media {
+/* About / Why Choose Jerry's */
+.cb-about {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4) var(--space-4);
-  background-color: #ffffff;
-  border-bottom: 2px solid var(--c-navy);
 }
 
-.showcase-card__img {
+.cb-about__media {
+  position: relative;
+}
+
+.cb-about__img {
   width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  padding: 0.5rem;
-  object-fit: contain;
-  background-color: var(--c-cream);
-  border: 2.5px solid var(--c-navy);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.cb-about__stat {
+  position: absolute;
+  right: 1rem;
+  bottom: -1rem;
+  padding: 0.85rem 1.2rem;
+  color: #ffffff;
+  background-color: var(--cb-navy);
+  border-left: 4px solid var(--cb-copper);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.cb-about__stat-big {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cb-about__stat-sub {
+  font-size: 0.74rem;
+  color: var(--color-text-inverse-muted);
+}
+
+.cb-promises-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.cb-promise-box {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--cb-blue);
+  background-color: var(--cb-ice);
   border-radius: var(--radius-md);
 }
 
-.faq-editorial {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-items: start;
-  gap: var(--space-6);
-  margin-top: var(--space-8);
-}
-
-.faq-buddy {
-  overflow: hidden;
-  background-color: var(--c-cream);
-  border: 3px solid var(--c-navy);
-  border-top: 8px solid var(--c-purple);
-  border-radius: var(--radius-fun);
-  box-shadow: var(--shadow-fun);
-}
-
-.faq-buddy__media {
-  overflow: hidden;
-  background-color: var(--c-sky-soft);
-}
-
-.faq-buddy__img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: center 15%;
-  animation: charFloat 4.4s ease-in-out infinite;
-}
-
-.faq-buddy__body {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-  padding: var(--space-5);
-}
-
-.faq-buddy__title {
+.cb-promise-box__title {
   font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-weight: 900;
-  color: var(--c-navy);
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: var(--cb-navy);
 }
 
-.faq-buddy__text {
-  font-size: var(--text-sm);
+.cb-promise-box__text {
+  margin-top: 0.25rem;
+  font-size: var(--text-xs);
+  line-height: 1.5;
   color: var(--color-text-muted);
 }
 
-.faq-trigger-lead {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  text-align: left;
+/* Services & Equipment Grids */
+.cb-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
 }
 
-.faq-trigger-icon {
-  display: inline-flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  width: 2.15rem;
-  height: 2.15rem;
+.cb-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+/* Promo & Financing Split Banner */
+.cb-promo {
+  padding: clamp(1.75rem, 4vw, 3rem);
   color: #ffffff;
-  background-color: var(--c-orange);
-  border: 2px solid var(--c-navy);
-  border-radius: 50%;
+  background: linear-gradient(120deg, var(--cb-navy) 0%, var(--cb-blue-dark) 100%);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
 }
 
-.accordion-item:nth-child(even) .faq-trigger-icon {
-  background-color: var(--c-sky-dark);
+.cb-promo__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.cb-promo__title {
+  margin-top: var(--space-2);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.cb-promo__text {
+  margin-top: var(--space-3);
+  max-width: 38rem;
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text-inverse-muted);
+}
+
+.cb-promo__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.cb-promo__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.cb-coupon-mini {
+  padding: 1rem;
+  border: 1.5px dashed rgba(255, 255, 255, 0.4);
+  background-color: rgba(7, 21, 41, 0.55);
+  border-radius: var(--radius-md);
+}
+
+.cb-coupon-mini__val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cb-coupon-mini__label {
+  font-size: var(--text-xs);
+  color: #bae6fd;
+}
+
+/* Reviews & Service Areas */
+.cb-review {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: #ffffff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.cb-review__stars {
+  display: inline-flex;
+  gap: 0.2rem;
+  color: var(--cb-copper);
+}
+
+.cb-review__quote {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--color-text);
+}
+
+.cb-review__author {
+  margin-top: auto;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  color: var(--cb-navy);
+}
+
+.cb-areas-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: var(--space-5);
+}
+
+.cb-area-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.95rem;
+  border: 1px solid var(--cb-ice-border);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--cb-navy);
+  background-color: #ffffff;
+  border-radius: var(--radius-full);
+}
+
+.cb-area-pill svg {
+  color: var(--cb-blue);
+}
+
+.cb-faq-wrap {
+  max-width: 52rem;
 }
 
 @media (min-width: 48rem) {
-  .guides-columns,
-  .showcase-grid {
+  .cb-promises-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cb-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cb-grid-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 64rem) {
-  .faq-editorial {
-    grid-template-columns: 0.36fr 0.64fr;
+  .cb-about {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: var(--space-12);
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .faq-buddy__img { animation: none; }
+  .cb-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cb-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cb-promo__grid {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: var(--space-8);
+  }
 }

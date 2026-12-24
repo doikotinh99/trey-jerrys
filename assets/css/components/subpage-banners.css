@@ -1,0 +1,131 @@
+/* CoolBreeze Pro Subpage Hero Media, Statement Strips & Corporate Service Banners */
+
+.page-hero-mascot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-hero-mascot__img {
+  width: 100%;
+  max-width: 24rem;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.statement-strip {
+  padding-block: 0.9rem;
+  background-color: var(--cb-blue);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid var(--cb-blue-dark);
+}
+
+.statement-strip__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.statement-strip__text {
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 0.85rem + 0.35vw, 1.05rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.banner-diagnostics,
+.banner-rainbow {
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  color: #ffffff;
+  background: linear-gradient(120deg, var(--cb-navy) 0%, var(--cb-blue-dark) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.banner-diagnostics__title,
+.banner-rainbow__title {
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.8vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.banner-rainbow__top {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #bae6fd;
+}
+
+.banner-diagnostics__list,
+.banner-rainbow__bullets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin-top: var(--space-4);
+}
+
+.banner-diagnostics__item,
+.banner-rainbow__bullet {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.9rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: #ffffff;
+  background-color: rgba(7, 21, 41, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+}
+
+.banner-diagnostics__item--highlight {
+  border-color: var(--cb-copper);
+  background-color: rgba(234, 88, 12, 0.25);
+}
+
+.banner-diagnostics__check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 1.35rem;
+  height: 1.35rem;
+  color: #ffffff;
+  background-color: var(--cb-blue);
+  border-radius: 50%;
+}
+
+.banner-rainbow__magnet {
+  display: inline-block;
+  margin-top: var(--space-5);
+  padding: 0.45rem 1rem;
+  font-family: var(--font-display);
+  font-size: var(--text-base);
+  font-weight: 800;
+  color: #ffffff;
+  background-color: var(--cb-copper);
+  border-radius: var(--radius-md);
+}
+
+.support-buddy__img {
+  width: 100%;
+  max-width: 18rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}

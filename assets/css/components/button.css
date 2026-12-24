@@ -1,4 +1,4 @@
-/* Buttons, Floating Urgent Dispatch Call Pill, and Back-to-Top */
+/* CoolBreeze Pro Buttons, Floating Dispatch Call Pill & Back-to-Top */
 
 .icon {
   flex-shrink: 0;
@@ -17,74 +17,87 @@
   justify-content: center;
   gap: var(--space-2);
   min-height: 2.85rem;
-  padding: 0.7rem 1.25rem;
-  border: 1px solid transparent;
+  padding: 0.68rem 1.3rem;
+  border: 1.5px solid transparent;
+  font-family: var(--font-display);
   font-size: var(--text-sm);
   font-weight: 700;
   line-height: 1.2;
   text-decoration: none;
   border-radius: var(--radius-md);
   cursor: pointer;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), filter var(--transition-fast);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
 .btn--lg {
-  min-height: 3.35rem;
-  padding: 0.85rem 1.4rem;
+  min-height: 3.25rem;
+  padding: 0.82rem 1.55rem;
   font-size: var(--text-base);
 }
 
 .btn--primary,
 .btn--accent {
-  color: var(--color-text-inverse);
-  background-color: var(--color-copper-600);
-  background-image: var(--gradient-copper);
+  color: #ffffff;
+  background-color: var(--cb-copper);
   box-shadow: var(--shadow-copper);
 }
 
 .btn--primary:hover,
 .btn--accent:hover {
-  filter: brightness(0.92);
-  box-shadow: 0 12px 26px rgba(217, 93, 22, 0.36);
+  background-color: var(--cb-copper-dark);
+  box-shadow: 0 12px 26px rgba(194, 65, 12, 0.36);
 }
 
 .btn--cool {
-  color: var(--color-text-inverse);
-  background-color: var(--color-teal-600);
-  background-image: var(--gradient-teal);
+  color: #ffffff;
+  background-color: var(--cb-blue);
+  box-shadow: var(--shadow-sm);
 }
 
 .btn--cool:hover {
-  filter: brightness(0.92);
+  background-color: var(--cb-blue-dark);
   box-shadow: var(--shadow-md);
+}
+
+.btn--white {
+  color: var(--cb-navy);
+  background-color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--white:hover {
+  color: var(--cb-blue-dark);
+  background-color: var(--cb-ice);
 }
 
 .btn--secondary,
 .btn--outline {
-  border-color: var(--color-slate-800);
-  color: var(--color-slate-900);
-  background-color: var(--color-surface);
+  border-color: var(--cb-navy);
+  color: var(--cb-navy);
+  background-color: #ffffff;
 }
 
 .btn--secondary:hover,
 .btn--outline:hover {
-  background-color: var(--color-teal-100);
-  border-color: var(--color-teal-600);
+  color: #ffffff;
+  background-color: var(--cb-navy);
 }
 
 .btn--secondary-inverse {
-  border-color: rgba(232, 207, 160, 0.45);
-  color: var(--color-text-inverse);
-  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
 .btn--secondary-inverse:hover {
-  border-color: var(--color-teal-400);
-  background-color: rgba(56, 201, 224, 0.16);
+  color: var(--cb-navy);
+  background-color: #ffffff;
+  border-color: #ffffff;
 }
 
 .btn--full {
@@ -99,19 +112,18 @@
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  padding: 0.55rem 1rem;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 0.55rem 1.05rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
   text-decoration: none;
-  color: var(--color-text-inverse);
-  background-color: var(--color-copper-600);
-  background-image: var(--gradient-copper);
+  color: #ffffff;
+  background-color: var(--cb-copper);
   border-radius: var(--radius-full);
   box-shadow: var(--shadow-copper);
-  transition: opacity 200ms ease, transform 200ms ease, filter var(--transition-fast);
+  transition: opacity 200ms ease, transform 200ms ease, background-color var(--transition-fast);
 }
 
 .floating-call:hover {
-  filter: brightness(0.93);
+  background-color: var(--cb-copper-dark);
 }
 
 .floating-call--hidden {
@@ -144,7 +156,7 @@
 }
 
 .floating-call__number {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   font-weight: 800;
 }
 
@@ -156,13 +168,14 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.55rem;
+  height: 2.55rem;
   padding: 0;
-  border: 1px solid var(--color-teal-600);
-  color: var(--color-text-inverse);
-  background-color: var(--color-slate-900);
+  border: 1.5px solid var(--cb-blue);
+  color: #ffffff;
+  background-color: var(--cb-navy);
   border-radius: 50%;
+  box-shadow: var(--shadow-md);
   cursor: pointer;
 }
 

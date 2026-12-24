@@ -1,83 +1,95 @@
-/* Design Tokens: Fun-But-Trustworthy Brand Palette for Jerry's Heating & Cooling */
+/* Design Tokens: CoolBreeze Pro Corporate HVAC Palette for Jerry's Heating & Cooling */
 
 :root {
-  --font-display: "Fredoka", "Baloo 2", "Nunito", ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-sans: "Nunito", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
 
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
   --text-base: 1rem;
-  --text-lg: clamp(1.0625rem, 1rem + 0.35vw, 1.1875rem);
-  --text-xl: clamp(1.25rem, 1.1rem + 0.65vw, 1.5rem);
-  --text-2xl: clamp(1.55rem, 1.25rem + 1.4vw, 2.35rem);
-  --text-3xl: clamp(1.75rem, 1.3rem + 2.2vw, 3.1rem);
+  --text-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-xl: clamp(1.22rem, 1.08rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.55rem, 1.25rem + 1.35vw, 2.35rem);
+  --text-3xl: clamp(1.95rem, 1.45rem + 2.2vw, 3.25rem);
 
-  /* Playful Core Palette Tokens (Client Spec) */
-  --c-orange: #ff7a1a;
-  --c-orange-dark: #c94a00;
-  --c-yellow: #ffc933;
-  --c-yellow-soft: #fff4cc;
-  --c-sky: #3bb8f5;
-  --c-sky-dark: #0369a1;
-  --c-sky-soft: #e6f6ff;
-  --c-purple: #8b5cf6;
-  --c-purple-dark: #6d28d9;
-  --c-purple-soft: #f3ecff;
-  --c-green: #34c759;
+  /* CoolBreeze Pro Core Tokens (Blue, Navy, White + Copper-Orange CTA) */
+  --cb-navy: #0b1f3a;
+  --cb-navy-deep: #071529;
+  --cb-navy-mid: #133158;
+  --cb-blue: #0284c7;
+  --cb-blue-dark: #0369a1;
+  --cb-blue-light: #38bdf8;
+  --cb-ice: #f0f7ff;
+  --cb-ice-border: #cde2f7;
+  --cb-copper: #ea580c;
+  --cb-copper-dark: #c2410c;
+  --cb-copper-soft: #fff3eb;
+
+  /* Backward-Compatible Brand Tokens for All Subpages & Catalog Modules */
+  --c-navy: var(--cb-navy);
+  --c-orange: var(--cb-copper);
+  --c-orange-dark: var(--cb-copper-dark);
+  --c-yellow: #38bdf8;
+  --c-yellow-soft: var(--cb-ice);
+  --c-sky: var(--cb-blue);
+  --c-sky-dark: var(--cb-blue-dark);
+  --c-sky-soft: var(--cb-ice);
+  --c-purple: var(--cb-blue);
+  --c-purple-dark: var(--cb-blue-dark);
+  --c-purple-soft: var(--cb-ice);
+  --c-green: #16a34a;
   --c-green-dark: #15803d;
-  --c-green-soft: #e8faee;
-  --c-red: #ff4d4f;
-  --c-red-dark: #c81e1e;
-  --c-red-soft: #ffecec;
-  --c-navy: #0f2a43;
-  --c-cream: #fff8ec;
+  --c-green-soft: #ecfdf3;
+  --c-red: #dc2626;
+  --c-red-dark: #b91c1c;
+  --c-red-soft: #fef2f2;
+  --c-cream: #f4f7fb;
 
-  /* Mapped Brand Tokens (Backward Compatible With All Subpages) */
-  --color-slate-950: #0b1f33;
-  --color-slate-900: var(--c-navy);
-  --color-slate-800: #163a5c;
-  --color-slate-700: #214e75;
+  --color-slate-950: var(--cb-navy-deep);
+  --color-slate-900: var(--cb-navy);
+  --color-slate-800: var(--cb-navy-mid);
+  --color-slate-700: #1e4270;
 
-  --color-copper-600: var(--c-orange);
-  --color-copper-700: var(--c-orange-dark);
-  --color-copper-100: #fff1e5;
+  --color-copper-600: var(--cb-copper);
+  --color-copper-700: var(--cb-copper-dark);
+  --color-copper-100: var(--cb-copper-soft);
 
-  --color-teal-600: #0284c7;
-  --color-teal-700: var(--c-sky-dark);
-  --color-teal-400: var(--c-sky);
-  --color-teal-100: var(--c-sky-soft);
+  --color-teal-600: var(--cb-blue);
+  --color-teal-700: var(--cb-blue-dark);
+  --color-teal-400: var(--cb-blue-light);
+  --color-teal-100: var(--cb-ice);
 
-  --color-leaf-600: var(--c-green-dark);
-  --color-leaf-400: var(--c-green);
-  --color-leaf-100: var(--c-green-soft);
+  --color-leaf-600: #15803d;
+  --color-leaf-400: #16a34a;
+  --color-leaf-100: #ecfdf3;
 
-  --color-gold-300: #ffe07d;
-  --color-gold-500: var(--c-yellow);
+  --color-gold-300: #bae6fd;
+  --color-gold-500: var(--cb-blue-light);
 
-  /* Bright Playful Content Surfaces */
+  /* Crisp Clean Surfaces */
   --color-bg: #ffffff;
-  --color-alabaster: var(--c-cream);
-  --color-mist: var(--c-sky-soft);
+  --color-alabaster: #f4f7fb;
+  --color-mist: #eaf3fc;
   --color-surface: #ffffff;
-  --color-border: #e6dac4;
-  --color-border-cool: #bde2f7;
+  --color-border: #dce6f2;
+  --color-border-cool: var(--cb-ice-border);
 
-  /* High-Contrast WCAG AA Typography Colors */
-  --color-text: var(--c-navy);
-  --color-text-muted: #334e68;
-  --color-text-subtle: #4c647d;
+  /* High-Contrast WCAG AA Typography */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
   --color-text-inverse: #ffffff;
-  --color-text-inverse-muted: #dcecf8;
+  --color-text-inverse-muted: #d6e6f7;
 
-  --color-success: var(--c-green-dark);
-  --color-error: var(--c-red-dark);
-  --color-focus: var(--c-sky-dark);
+  --color-success: #15803d;
+  --color-error: #b91c1c;
+  --color-focus: var(--cb-blue);
 
-  /* Playful Gradients */
-  --gradient-logo-spectrum: linear-gradient(90deg, #ff4d4f 0%, #ff7a1a 25%, #ffc933 50%, #34c759 75%, #3bb8f5 100%);
-  --gradient-hero-text: linear-gradient(135deg, #ff7a1a 0%, #ff4d4f 50%, #8b5cf6 100%);
-  --gradient-copper: linear-gradient(135deg, #ff7a1a 0%, #e65c00 100%);
-  --gradient-teal: linear-gradient(135deg, #1ea7eb 0%, #0369a1 100%);
+  /* Clean Modern Gradients (Zero Rainbow) */
+  --gradient-logo-spectrum: linear-gradient(90deg, var(--cb-navy) 0%, var(--cb-blue) 100%);
+  --gradient-hero-text: linear-gradient(135deg, #ffffff 0%, #bae6fd 100%);
+  --gradient-copper: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  --gradient-teal: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -87,20 +99,21 @@
   --space-6: 1.5rem;
   --space-8: 2rem;
   --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
+  --space-12: 3.5rem;
+  --space-16: 4.5rem;
 
-  --container-max: 76rem;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.95rem;
-  --radius-lg: 1.35rem;
-  --radius-fun: 1.65rem;
+  --container-max: 78rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-fun: 0.875rem;
   --radius-full: 9999px;
 
-  --border-fun: 3px solid var(--c-navy);
-  --shadow-sm: 0 3px 10px rgba(15, 42, 67, 0.08);
-  --shadow-md: 0 12px 28px rgba(15, 42, 67, 0.12);
-  --shadow-fun: 0 6px 0 rgba(15, 42, 67, 0.16);
-  --shadow-copper: 0 8px 22px rgba(255, 122, 26, 0.34);
+  --border-fun: 1px solid var(--color-border);
+  --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.06);
+  --shadow-md: 0 10px 28px rgba(11, 31, 58, 0.1);
+  --shadow-lg: 0 18px 42px rgba(7, 21, 41, 0.18);
+  --shadow-fun: 0 8px 24px rgba(11, 31, 58, 0.1);
+  --shadow-copper: 0 8px 22px rgba(234, 88, 12, 0.3);
   --transition-fast: 170ms cubic-bezier(0.22, 1, 0.36, 1);
 }
