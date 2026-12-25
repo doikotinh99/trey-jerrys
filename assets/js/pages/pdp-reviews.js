@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, setText, createEl } from "../core/dom.js?v=20261224.2";
-import { createIcon, createStarRow } from "../core/products-store.js?v=20261224.2";
+import { qs, setText, createEl } from "../core/dom.js?v=20261224.3";
+import { createIcon, createStarRow } from "../core/products-store.js?v=20261224.3";
 
 /**
  * Renders verified customer reviews, rating summary, and 5-star breakdown bars.

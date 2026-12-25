@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa, setText, createEl } from "../core/dom.js?v=20261224.2";
-import { createIcon, matchesCriteria } from "../core/products-store.js?v=20261224.2";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=20261224.3";
+import { createIcon, matchesCriteria } from "../core/products-store.js?v=20261224.3";
 
 const DOCK_CATS = [
   ["all", "All Equipment", "icon-grid"],

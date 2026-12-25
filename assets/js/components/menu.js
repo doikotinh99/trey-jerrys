@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js?v=20261224.2";
-import { on, delegate } from "../core/events.js?v=20261224.2";
+import { qs, qsa } from "../core/dom.js?v=20261224.3";
+import { on, delegate } from "../core/events.js?v=20261224.3";
 
 const DESKTOP_MEDIA_QUERY = "(min-width: 64rem)";
 const HOVER_CLOSE_DELAY_MS = 130;

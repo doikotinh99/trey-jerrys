@@ -1,6 +1,6 @@
 "use strict";
 
-import { createEl } from "../core/dom.js?v=20261224.2";
+import { createEl } from "../core/dom.js?v=20261224.3";
 import {
   createStarRow,
   getFallbackImage,
@@ -8,8 +8,8 @@ import {
   getProductSector,
   getProductStage,
   getProductWidth
-} from "../core/products-store.js?v=20261224.2";
-import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js?v=20261224.2";
+} from "../core/products-store.js?v=20261224.3";
+import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js?v=20261224.3";
 
 /**
  * Renders Jerry's Showroom horizontal split cards (2-col editorial or compact list).
@@ -46,10 +46,15 @@ export function renderCatalogCards(container, items, roleMode, viewMode) {
 
     const body = createEl("div", { className: "showroom-card__body" });
     const kicker = createEl("div", { className: "showroom-card__kicker" });
-    kicker.append(
-      createEl("span", { text: `${p.brand} • ${getProductSector(p)}` }),
-      createEl("span", { className: "showroom-card__eff", text: p.efficiency || p.series || "OEM" })
+    const isAccessory = Boolean(
+      p.is_part || p.category === "parts" || p.category === "filters" || p.category === "thermostats"
     );
+    const effLabel = isAccessory ? (p.series || "OEM") : (p.efficiency || p.series || "HVAC");
+    const sameAsTag = Boolean(p.tag && effLabel.trim().toLowerCase() === p.tag.trim().toLowerCase());
+    kicker.append(createEl("span", { text: `${p.brand} • ${getProductSector(p)}` }));
+    if (effLabel && !sameAsTag) {
+      kicker.append(createEl("span", { className: "showroom-card__eff", text: effLabel }));
+    }
 
     const title = createEl("h3", { className: "showroom-card__title" });
     title.append(createEl("a", { className: "showroom-card__title-link", text: p.name, attrs: { href } }));
@@ -61,12 +66,19 @@ export function renderCatalogCards(container, items, roleMode, viewMode) {
 
     const specs = createEl("div", { className: "showroom-card__specs" });
     const stageText = getProductStage(p) === "two" ? "Two Stage" : getProductStage(p) === "variable" ? "Variable" : "Single Stage";
-    const pairs = [
-      ["Stage", stageText],
-      ["Airflow", getProductAirflow(p) === "downflow" ? "Downflow" : "Upflow"],
-      ["Cabinet", getProductWidth(p)],
-      ["Capacity", p.btu || "Standard"]
-    ];
+    const pairs = isAccessory
+      ? [
+          ["Category", getProductSector(p)],
+          ["Brand", p.brand || "OEM"],
+          ["Series", p.series || "Direct Fit"],
+          ["Stock", p.specialOrder ? "Special Order" : "Local Stock"]
+        ]
+      : [
+          ["Stage", stageText],
+          ["Airflow", getProductAirflow(p) === "downflow" ? "Downflow" : "Upflow"],
+          ["Cabinet", getProductWidth(p)],
+          ["Capacity", p.btu || "Standard"]
+        ];
     for (const [k, v] of pairs) {
       const cell = createEl("div", { className: "showroom-card__spec" });
       cell.append(createEl("strong", { text: k }), createEl("span", { text: v }));
