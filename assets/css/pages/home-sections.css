@@ -158,10 +158,18 @@
 }
 
 .cb-promo__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
   margin-top: var(--space-5);
+}
+
+.cb-promo__actions .btn {
+  width: 100%;
+  min-height: 2.85rem;
+  padding: 0.62rem 0.55rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
 }
 
 .cb-promo__cards {
@@ -253,35 +261,16 @@
 }
 
 @media (min-width: 48rem) {
-  .cb-promises-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .cb-grid-3 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .cb-grid-4 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  .cb-promo__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+  .cb-promo__actions .btn { width: auto; min-height: 3.25rem; padding: 0.82rem 1.55rem; font-size: var(--text-base); }
+  .cb-promises-grid,
+  .cb-grid-3,
+  .cb-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 64rem) {
-  .cb-about {
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: var(--space-12);
-  }
-
-  .cb-grid-3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .cb-grid-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .cb-promo__grid {
-    grid-template-columns: 1.25fr 0.75fr;
-    gap: var(--space-8);
-  }
+  .cb-about { grid-template-columns: 0.95fr 1.05fr; gap: var(--space-12); }
+  .cb-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cb-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cb-promo__grid { grid-template-columns: 1.25fr 0.75fr; gap: var(--space-8); }
 }

@@ -104,10 +104,18 @@
 }
 
 .cb-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
   margin-top: var(--space-6);
+}
+
+.cb-hero__actions .btn {
+  width: 100%;
+  min-height: 2.85rem;
+  padding: 0.62rem 0.55rem;
+  font-size: 0.82rem;
+  white-space: nowrap;
 }
 
 .cb-hero__card {
@@ -145,31 +153,6 @@
 .cb-hero__card-item svg {
   margin-top: 0.15rem;
   color: var(--cb-blue-light);
-}
-
-.cb-hero__card-phone {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  width: 100%;
-  margin-top: var(--space-5);
-  padding: 0.72rem 1rem;
-  border: 1px solid rgba(56, 189, 248, 0.45);
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 800;
-  text-decoration: none;
-  color: #ffffff;
-  background-color: rgba(3, 105, 161, 0.45);
-  border-radius: var(--radius-md);
-  transition: background-color var(--transition-fast), border-color var(--transition-fast);
-}
-
-.cb-hero__card-phone:hover {
-  color: #ffffff;
-  background-color: var(--cb-copper);
-  border-color: var(--cb-copper);
 }
 
 /* CoolBreeze Signature 4-Column Blue Service Bar */
@@ -259,6 +242,19 @@
 }
 
 @media (min-width: 48rem) {
+  .cb-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .cb-hero__actions .btn {
+    width: auto;
+    min-height: 3.25rem;
+    padding: 0.82rem 1.55rem;
+    font-size: var(--text-base);
+  }
+
   .cb-hero__promises {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, max-content));
