@@ -46,22 +46,7 @@
 }
 
 .top-bar__phone {
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.22rem 0.75rem;
-  font-weight: 700;
-  white-space: nowrap;
-  text-decoration: none;
-  color: #ffffff;
-  background-color: var(--cb-blue-dark);
-  border-radius: var(--radius-sm);
-  transition: background-color var(--transition-fast);
-}
-
-.top-bar__phone:hover {
-  background-color: var(--cb-copper);
+  display: none;
 }
 
 .site-header {

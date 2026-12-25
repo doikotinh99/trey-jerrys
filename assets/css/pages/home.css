@@ -111,11 +111,12 @@
 }
 
 .cb-hero__card {
-  display: none;
-  padding: var(--space-6);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background-color: rgba(11, 31, 58, 0.84);
+  display: block;
+  padding: var(--space-5);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(11, 31, 58, 0.88);
   border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
   backdrop-filter: blur(8px);
 }
 
@@ -181,30 +182,44 @@
 .cb-bar {
   display: grid;
   grid-template-columns: 1fr;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow: var(--shadow-lg);
+  gap: 0.75rem;
 }
 
 .cb-bar__tile {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   gap: 0.45rem;
   padding: 1.5rem 1.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
   text-decoration: none;
   color: #ffffff;
   background-color: #0a57a2;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-  transition: background-color var(--transition-fast);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 18px 38px rgba(7, 21, 41, 0.26), 0 6px 14px rgba(10, 87, 162, 0.2);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .cb-bar__tile:nth-child(even) {
   background-color: var(--cb-blue-dark);
 }
 
-.cb-bar__tile:hover {
+.cb-bar__tile:hover,
+.cb-bar__tile:focus-visible {
+  z-index: 2;
+  transform: translateY(-6px);
   background-color: var(--cb-navy);
+  border-color: var(--cb-blue-light);
+  box-shadow: 0 26px 52px rgba(7, 21, 41, 0.38), 0 10px 22px rgba(2, 132, 199, 0.28);
+}
+
+.cb-bar__tile:hover .cb-bar__cta svg {
+  transform: translateX(3px);
+}
+
+.cb-bar__cta svg {
+  transition: transform var(--transition-fast);
 }
 
 .cb-bar__icon {
@@ -252,10 +267,7 @@
 
   .cb-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .cb-bar__tile {
-    border-right: 1px solid rgba(255, 255, 255, 0.14);
+    gap: 1rem;
   }
 }
 
@@ -271,14 +283,11 @@
   }
 
   .cb-hero__card {
-    display: block;
+    padding: var(--space-6);
   }
 
   .cb-bar {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .cb-bar__tile {
-    border-bottom: 0;
+    gap: 1rem;
   }
 }

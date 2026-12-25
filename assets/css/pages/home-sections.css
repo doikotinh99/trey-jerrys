@@ -5,6 +5,11 @@
   margin-bottom: var(--space-8);
 }
 
+.cb-section-head--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
 .cb-eyebrow {
   display: inline-block;
   margin-bottom: var(--space-2);
@@ -243,7 +248,8 @@
 }
 
 .cb-faq-wrap {
-  max-width: 52rem;
+  max-width: 56rem;
+  margin-inline: auto;
 }
 
 @media (min-width: 48rem) {
